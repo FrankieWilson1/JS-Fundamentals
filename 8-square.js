@@ -20,5 +20,5 @@ if (Number(isNumber)) {
 		console.log(x);
 	}
 } else {
-	console.log("Missing number of occurrences");
+	console.log("Missing size");
 }
